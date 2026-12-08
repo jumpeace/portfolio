@@ -14,7 +14,7 @@ const timeline = [
             {
                 "date": "2026.06",
                 "title": "人工知能学会全国大会で発表",
-                "tags": ["モデルベース強化学習", "DreamerV3"],
+                "tags": ["マルチエージェント経路探索", "モデルベース強化学習", "DreamerV3"],
                 "description": "ロボットと作業員が共存する倉庫におけるロボットの運搬ルートの最適化問題に対して、モデルベース強化学習のDreamerV3を用いた研究を発表しました。",
                 "links": [
                     {
@@ -128,7 +128,7 @@ const timeline = [
             {
                 "date": "2021.08 - 09",
                 "title": "コトヒラ工業株式会社にて2週間のインターンシップ",
-                "tags": ["Windows Form"],
+                "tags": ["C#", "Windows Form"],
                 "description": "社内SEを体験し、製品貸出システムをWindowsアプリケーションとして開発しました。",
             },
         ]
